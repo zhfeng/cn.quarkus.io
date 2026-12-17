@@ -53,6 +53,18 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>**Important:** the guides are maintained in the main Quarkus repository and pull requests should be submitted there:
+https://github.com/quarkusio/quarkus/tree/main/docs/src/main/asciidoc.
+</seg>
+      </tuv>
+      <tuv xml:lang="zh_CN">
+        <seg>**重要：** 指南保存在主Quarkus仓库中，合并请求应该提交在那里：
+https://github.com/quarkusio/quarkus/tree/main/docs/src/main/asciidoc.
+</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>*Experimental*: early feedback is requested to mature the idea. There is no guarantee of stability nor long term presence in the platform until the solution matures. Such extensions are at the beginning of their maturation process.</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
@@ -188,6 +200,14 @@
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>.</seg>
+      </tuv>
+      <tuv xml:lang="zh_CN">
+        <seg>。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>./gradlew build -Dquarkus.package.type=native -Dquarkus.native.container-build=true {build-additional-parameters}
 </seg>
       </tuv>
@@ -628,14 +648,6 @@
       </tuv>
       <tuv xml:lang="zh_CN">
         <seg>/guides/dev-ui</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv xml:lang="en">
-        <seg>/guides/dev-ui-v2</seg>
-      </tuv>
-      <tuv xml:lang="zh_CN">
-        <seg>/guides/dev-ui-v2</seg>
       </tuv>
     </tu>
     <tu>
@@ -2825,6 +2837,14 @@ they have either a "User" or "Admin" role assigned.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>A Kubernetes Native Java stack tailored for OpenJDK HotSpot and GraalVM, crafted from the best of breed Java libraries and standards.</seg>
+      </tuv>
+      <tuv xml:lang="zh_CN">
+        <seg>Kubernetes Native Java栈为OpenJDK HotSpot和GraalVM量身定制，从Java库和标准中精心打造。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>A `MutinyEmitter` to send message to a channel, so it can be easily integrated with the Mutiny API exposed by Hibernate Reactive or Hibernate Reactive with Panache.</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
@@ -3800,6 +3820,14 @@ remove the other dependencies to shrink your deployment.</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
         <seg>替代方案 - 使用 ubi-minimal</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Alternative Languages</seg>
+      </tuv>
+      <tuv xml:lang="zh_CN">
+        <seg>替代语言</seg>
       </tuv>
     </tu>
     <tu>
@@ -6192,7 +6220,7 @@ Then, open the project in your favorite IDE.</seg>
 {quickstarts-archive-url}[archive].</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
-        <seg>克隆 Git 仓库： `git clone {quickstarts-clone-url}` ，或者下载 {quickstarts-archive-url}[存档] 。</seg>
+        <seg>克隆 Git 仓库: `git clone {quickstarts-clone-url}` ，或下载一个 {quickstarts-archive-url}[存档] 。</seg>
       </tuv>
     </tu>
     <tu>
@@ -6265,14 +6293,6 @@ Then, open the project in your favorite IDE.</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
         <seg>用SmallRye Metrics收集指标</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv xml:lang="en">
-        <seg>Combine both the familiar imperative code and the reactive style when developing applications.</seg>
-      </tuv>
-      <tuv xml:lang="zh_CN">
-        <seg>在开发应用程序时，将熟悉的指令式和响应式代码风格结合起来。</seg>
       </tuv>
     </tu>
     <tu>
@@ -9499,7 +9519,7 @@ This time, we will not accumulate the file's content in memory and write it in o
 Create a new project with the following command:</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
-        <seg>首先，我们需要一个新的项目。使用以下命令创建一个新的项目:</seg>
+        <seg>首先，我们需要一个新的工程项目。用以下命令创建一个新项目：</seg>
       </tuv>
     </tu>
     <tu>
@@ -10700,7 +10720,7 @@ be rejected.</seg>
         <seg>GraalVM binaries are not (yet) notarized for macOS Catalina as reported in this https://github.com/oracle/graal/issues/1724[GraalVM issue]. This means that you may see the following error when using `gu`:</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
-        <seg>GraalVM的二进制文件（尚未）对macOS Catalina进行认证，正如这个 https://github.com/oracle/graal/issues/1724[GralVM问题] 中所报告的那样。这意味着您在使用 `gu` 时可能会看到以下错误：</seg>
+        <seg>GraalVM的二进制文件（尚未）对macOS Catalina进行认证，正如这个 https://github.com/oracle/graal/issues/1724[GralVM问题]中所报告的那样。这意味着您在使用 `gu` 时可能会看到以下错误：</seg>
       </tuv>
     </tu>
     <tu>
@@ -20425,14 +20445,6 @@ It includes many reactive features and offers a broad ecosystem.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
-        <seg>Quarkus is an Open Source project licensed under the &lt;a href="https://www.apache.org/licenses/LICENSE-2.0"&gt;Apache License version 2.0&lt;/a&gt;. First and foremost, it is an open community where contributions, ideas and discussions are done in the open and contributors are welcome. Let’s join forces in building the future of Java applications.</seg>
-      </tuv>
-      <tuv xml:lang="zh_CN">
-        <seg>Quarkus是一个在&lt;a href="https://www.apache.org/licenses/LICENSE-2.0"&gt;Apache许可证2.0版&lt;/a&gt;下许可的开源项目。首先，它是一个开放的社区，在这里，贡献、想法和讨论都是公开进行的，并且欢迎贡献者。让我们携手共建Java应用的未来。</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv xml:lang="en">
         <seg>Quarkus is an Open Source project licensed under the https://www.apache.org/licenses/LICENSE-2.0[Apache License version 2.0].</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
@@ -21290,6 +21302,14 @@ On the `@Incoming` methods, you can control how multiple channels are merged usi
       </tuv>
       <tuv xml:lang="zh_CN">
         <seg>推荐使用的GraalVM版本。</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
+        <seg>Red Hat Build of Quarkus</seg>
+      </tuv>
+      <tuv xml:lang="zh_CN">
+        <seg>红帽的Quarkus构建</seg>
       </tuv>
     </tu>
     <tu>
@@ -22703,7 +22723,7 @@ for your lambda deployment.</seg>
         <seg>由于我们不受标准的限制，我们可以超越并扩展您的可能性。当然，Quarkus不是一个被动的消费者。我们的目标是改进和创新我们所使用的技术，并为我们所依赖的开源项目和标准做出贡献。</seg>
       </tuv>
     </tu>
-    <tu>
+  <tu>
       <tuv xml:lang="en">
         <seg>Single Page Application (SPA) typically uses `XMLHttpRequest`(XHR) and the JavaScript utility code provided by the OpenID Connect provider to acquire a bearer token and use it
 to access Quarkus `service` applications.</seg>
@@ -25996,14 +26016,6 @@ You can learn more about it in the link:https://docs.oracle.com/javase/8/docs/ap
     </tu>
     <tu>
       <tuv xml:lang="en">
-        <seg>The format for durations uses the standard `java.time.Duration` format.  You can learn more about it in the link:https://docs.oracle.com/javase/8/docs/api/java/time/Duration.html#parse-java.lang.CharSequence-[Duration#parse() javadoc].</seg>
-      </tuv>
-      <tuv xml:lang="zh_CN">
-        <seg>持续时间的格式使用标准的 `java.time.Duration` 格式您可以在 https://docs.oracle.com/javase/8/docs/api/java/time/Duration.html#parse-java.lang.CharSequence-[Duration#parse() javadoc] 中了解更多信息。</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv xml:lang="en">
         <seg>The framework verifies that the producer/consumer chain is complete,
 meaning that if the application writes messages into an in-memory channel (using a method with only `@Outgoing`, or an `Emitter`),
 it must also consume the messages from within the application (using a method with only `@Incoming` or using an unmanaged stream).</seg>
@@ -28736,7 +28748,7 @@ passwords.</seg>
         <seg>This guide demonstrates how your Quarkus application can utilize SmallRye Reactive Messaging to consume and produce HTTP messages.</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
-        <seg>本指南展示了你的Quarkus应用程序如何利用SmallRye响应式消息传递来消费和提供HTTP消息。</seg>
+        <seg>本指南演示您的 Quarkus 应用程序如何利用 SmallRye Reactive Messaging 来使用和生成 HTTP 消息。</seg>
       </tuv>
     </tu>
     <tu>
@@ -31586,7 +31598,7 @@ Failure to do so will prevent Jackson specific customizations provided by variou
         <seg>Using HTTP with Reactive Messaging</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
-        <seg>使用HTTP与响应式消息传递</seg>
+        <seg>将 HTTP 与响应式消息结合使用</seg>
       </tuv>
     </tu>
     <tu>
@@ -32034,7 +32046,7 @@ Failure to do so will prevent Jackson specific customizations provided by variou
         <seg>Using Vert.x clients</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
-        <seg>使用Vert.x客户端</seg>
+        <seg>使用 Vert.x 客户端</seg>
       </tuv>
     </tu>
     <tu>
@@ -33090,6 +33102,14 @@ providing an asynchronous and non-blocking way to connect to Redis.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
+        <seg>What is Quarkus?</seg>
+      </tuv>
+      <tuv xml:lang="zh_CN">
+        <seg>Quarkus是什么？</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv xml:lang="en">
         <seg>What is a Quarkus extension?</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
@@ -33124,7 +33144,7 @@ Type: _string_</seg>
         <seg>"超音速亚原子Java"是什么意思。</seg>
       </tuv>
     </tu>
-  <tu>
+    <tu>
       <tuv xml:lang="en">
         <seg>What we're doing in Panache is allow you to write your Hibernate Reactive entities like this:</seg>
       </tuv>
@@ -34817,14 +34837,6 @@ Otherwise, `PT` is implicitly prepended to the value to obtain a standard `java.
       </tuv>
       <tuv xml:lang="zh_CN">
         <seg>您还可以提供以数字开头的持续时间值。 在这种情况下，如果该值仅包含一个数字，则转换器将该值视为秒。 否则，`PT` 会隐式添加到值的前面，以获得标准的`java.time.Duration` 格式。</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv xml:lang="en">
-        <seg>You can also provide duration values starting with a number.  In this case, if the value consists only of a number, the converter treats the value as seconds.  Otherwise, `PT` is implicitly prepended to the value to obtain a standard `java.time.Duration` format.</seg>
-      </tuv>
-      <tuv xml:lang="zh_CN">
-        <seg>您还可以提供以数字开头的持续时间值。 在这种情况下，如果该值仅包含一个数字，则转换器将该值视为秒。 否则，`PT` 会隐式添加到值的前面，以获得标准的 `java.time.Duration` 格式。</seg>
       </tuv>
     </tu>
     <tu>
@@ -39183,26 +39195,10 @@ your migration as you normally do</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
-        <seg>core, tooling, native</seg>
-      </tuv>
-      <tuv xml:lang="zh_CN">
-        <seg>core, tooling, native</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv xml:lang="en">
         <seg>core, writing-extensions</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
         <seg>core, writing-extensions</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv xml:lang="en">
-        <seg>core, writing-extensions, native</seg>
-      </tuv>
-      <tuv xml:lang="zh_CN">
-        <seg>core, writing-extensions, native</seg>
       </tuv>
     </tu>
     <tu>
@@ -39395,14 +39391,6 @@ your migration as you normally do</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
         <seg>dev-services.adoc</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv xml:lang="en">
-        <seg>dev-ui-v2.adoc</seg>
-      </tuv>
-      <tuv xml:lang="zh_CN">
-        <seg>dev-ui-v2.adoc</seg>
       </tuv>
     </tu>
     <tu>
@@ -40218,7 +40206,7 @@ Similar to a message queue, or an enterprise messaging platform, it lets you:</s
  https://download.jboss.org/jbosstools/vscode/snapshots/vscode-quarkus/?C=M;O=D[Development Builds]</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
-        <seg>link:https://marketplace.visualstudio.com/items?itemName=redhat.vscode-quarkus[插件市场]  link:https://download.jboss.org/jbosstools/vscode/snapshots/vscode-quarkus/?C=M;O=D[构建产物归档]</seg>
+        <seg>link:https://marketplace.visualstudio.com/items?itemName=redhat.vscode-quarkus[插件市场]  link:https://download.jboss.org/jbosstools/vscode/snapshots/vscode-quarkus/?C=M;O=D[构建产物归档] </seg>
       </tuv>
     </tu>
     <tu>
@@ -40236,7 +40224,7 @@ Similar to a message queue, or an enterprise messaging platform, it lets you:</s
 https://download.jboss.org/jbosstools/intellij/snapshots/intellij-quarkus/[Development Builds]</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
-        <seg>link:https://plugins.jetbrains.com/plugin/13234-quarkus/versions[插件市场]  link:https://download.jboss.org/jbosstools/intellij/snapshots/intellij-quarkus/[构建产物归档]</seg>
+        <seg>link:https://plugins.jetbrains.com/plugin/13234-quarkus/versions[插件市场]  link:https://download.jboss.org/jbosstools/intellij/snapshots/intellij-quarkus/[构建产物归档] </seg>
       </tuv>
     </tu>
     <tu>
@@ -43127,10 +43115,10 @@ or rolled-back only at termination of the reactive value.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
-        <seg>tooling, native</seg>
+        <seg>tooling, data</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
-        <seg>tooling, native</seg>
+        <seg>tooling, data</seg>
       </tuv>
     </tu>
     <tu>
@@ -43247,18 +43235,10 @@ or rolled-back only at termination of the reactive value.</seg>
     </tu>
     <tu>
       <tuv xml:lang="en">
-        <seg>web, observability</seg>
+        <seg>web, security</seg>
       </tuv>
       <tuv xml:lang="zh_CN">
-        <seg>web, observability</seg>
-      </tuv>
-    </tu>
-    <tu>
-      <tuv xml:lang="en">
-        <seg>web, serialization</seg>
-      </tuv>
-      <tuv xml:lang="zh_CN">
-        <seg>web, serialization</seg>
+        <seg>web, security</seg>
       </tuv>
     </tu>
     <tu>
